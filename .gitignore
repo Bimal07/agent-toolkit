@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local.*
+profile-source.md
+__pycache__/
+node_modules/
