@@ -8,6 +8,7 @@ A personal collection of reusable skills and extensions for LLM agents.
 | --- | --- | --- |
 | [Good Morning](skills/good-morning/SKILL.md) | Combines Slack, Jira, and Gmail into one prioritized brief and saves it to an Obsidian daily note. | Connected sources and a configured, writable Obsidian vault. |
 | [LinkedIn Job Match](skills/linkedin-job-match/SKILL.md) | Reviews LinkedIn jobs posted in the past 24 hours, compares them with a candidate profile, and saves matches to TickTick. | Chrome browser control, a candidate profile, and connected TickTick tools. |
+| [Meeting Notes](skills/meeting-notes/SKILL.md) | Extracts highlights and action items from meeting transcripts and appends them to the meeting date's Obsidian daily note. | A transcript and a configured, writable Obsidian vault for saving. |
 
 To install a skill, copy its entire directory to the skills location documented by your agent client. You can also open a checkout in your agent and ask it to follow the `SKILL.md` directly.
 
