@@ -6,7 +6,7 @@ A personal collection of reusable skills and extensions for LLM agents.
 
 | Skill | What it does | Requirements |
 | --- | --- | --- |
-| [Good Morning](skills/good-morning/SKILL.md) | Combines Slack, Jira, and Gmail into one prioritized brief, with urgent items, action requests, and material changes. | Read access to Slack, Jira (Atlassian), and Gmail for full coverage. |
+| [Good Morning](skills/good-morning/SKILL.md) | Combines Slack, Jira, and Gmail into one prioritized brief and saves it to an Obsidian daily note. | Connected sources and a configured, writable Obsidian vault. |
 | [LinkedIn Job Match](skills/linkedin-job-match/SKILL.md) | Reviews LinkedIn jobs posted in the past 24 hours, compares them with a candidate profile, and saves matches to TickTick. | Chrome browser control, a candidate profile, and connected TickTick tools. |
 
 To install a skill, copy its entire directory to the skills location documented by your agent client. You can also open a checkout in your agent and ask it to follow the `SKILL.md` directly.
